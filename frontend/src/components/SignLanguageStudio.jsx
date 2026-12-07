@@ -254,8 +254,11 @@ export default function SignLanguageStudio({ isHighContrast = false }) {
                   currentSign={{
                     term: activeSign.term,
                     gloss: activeSign.gloss,
+                    svgType: activeSign.svgType,
                     handshape: activeSign.handshape,
                     movement: activeSign.movement,
+                    location: activeSign.location,
+                    steps: activeSign.steps,
                     description: activeSign.description
                   }}
                   learnerId="deaf_demo_learner"
